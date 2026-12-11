@@ -29,8 +29,7 @@
 <section id="projects" style="padding-top: 64px;">
   <div class="page">
     <h2 class="heading">Projects</h2>
-    <p class="desc intro">Things I built in my free time to explore new methods and tools.</p>
-
+    <p class="desc intro">Projects I worked on outside of paid work.</p>
     <div class="card-list">
 
       <!-- Flood detection -->
@@ -49,6 +48,21 @@
         </div>
       </div>
 
+     <!-- Baseball forecasting -->
+      <div class="card">
+        <div class="thumb">
+          <img src="assets/summary.png" alt="Bar charts of validation error for seven forecasting models for strikeouts and home runs, with the noise floor marked">
+        </div>
+        <div>
+          <h3>Forecasting Strikeouts and Home Runs</h3>
+          <p class="desc">Built for the Toronto Blue Jays R&amp;D technical exercise: forecast 2027 strikeouts and home runs per 600 plate appearances for 455 MLB hitters, from box scores and bat-tracking data. Raw past rates are noisy for players with few plate appearances, so the main gain comes from shrinking each player's rate towards the league average, with the amount tuned on validation data. A ridge regression on top adds swing speed and attack angle. On the held-out 2026 season it reaches an error of <span class="metric">22.2</span> strikeouts and <span class="metric">6.6</span> home runs per 600 PA, closing about two thirds of the gap between the league average and the noise floor.</p>
+          <div class="stack">Python · scikit-learn · XGBoost · ridge regression · shrinkage · walk-forward validation</div>
+          <div class="links">
+            <a href="https://github.com/kelevy/strikeout-homerun-forecasts" target="_blank" rel="noopener">View on GitHub</a>
+          </div>
+        </div>
+      </div>
+      
       <!-- Bayesian redshift -->
       <div class="card">
         <div class="thumb">
