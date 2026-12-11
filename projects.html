@@ -55,8 +55,7 @@
         </div>
         <div>
           <h3>Forecasting Strikeouts and Home Runs</h3>
-          <p class="desc">Built for the Toronto Blue Jays R&amp;D technical exercise: forecast 2027 strikeouts and home runs per 600 plate appearances for 455 MLB hitters, from box scores and bat-tracking data. Raw past rates are noisy for players with few plate appearances, so the main gain comes from shrinking each player's rate towards the league average, with the amount tuned on validation data. A ridge regression on top adds swing speed and attack angle. On the held-out 2026 season it reaches an error of <span class="metric">22.2</span> strikeouts and <span class="metric">6.6</span> home runs per 600 PA, closing about two thirds of the gap between the league average and the noise floor.</p>
-          <div class="stack">Python · scikit-learn · XGBoost · ridge regression · shrinkage · walk-forward validation</div>
+          <p class="desc">Built for the Toronto Blue Jays R&amp;D technical exercise: forecast each MLB hitter's 2027 strikeouts and home runs per 600 plate appearances, using box scores and bat-tracking data for 455 players. A player's own past rate is noisy when he has few plate appearances, so the biggest gain came from shrinking it towards the league average, with the strength tuned on validation data. A ridge regression on top adds bat-tracking features such as swing speed, which mostly helps for home runs. On the held-out 2026 season the typical error is <span class="metric">22.2</span> strikeouts and <span class="metric">6.6</span> home runs per 600 PA, closing 65% and 73% of the gap between the league average and the noise floor.</p>          <div class="stack">Python · scikit-learn · XGBoost · ridge regression · shrinkage · walk-forward validation</div>
           <div class="links">
             <a href="https://github.com/kelevy/strikeout-homerun-forecasts" target="_blank" rel="noopener">View on GitHub</a>
           </div>
